@@ -54,8 +54,8 @@ npm i csv-parser
     database:"pd_victor_suarez_manglar",
     host:"localhost",
     port:5432,
-    user:"victor",
-    password:"SuarezPy**22*"
+    user:"",
+    password:"*"
 ```
 
 4. Start server:
